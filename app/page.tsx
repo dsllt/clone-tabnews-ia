@@ -8,6 +8,7 @@ export default function Home() {
       <p>Quero avisar que estou voltando para casa no dia:</p>
       <div className="date">22 de novembro</div>
       <p className="muted">Mal posso esperar para ver todo mundo.</p>
+      <p className="muted">Site em construção.</p>
     </main>
   );
 }
