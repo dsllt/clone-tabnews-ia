@@ -15,6 +15,9 @@
 - `npm run dev`: servidor de desenvolvimento
 - `npm run build`: build de produção
 - `npm run start`: servidor de produção (requer build antes)
+- `npm run lint`: verificação de código com ESLint
+- `npm run format`: formata os arquivos com Prettier
+- `npm run format:check`: verifica a formatação sem alterar arquivos
 
 ## Convenções
 
