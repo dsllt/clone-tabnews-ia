@@ -18,6 +18,10 @@ describe("GET /api/v1/status", () => {
     expect(Date.parse(updated_at)).toBeLessThanOrEqual(Date.now());
   });
 
+  test("responde à consulta", async () => {
+    await fetch(`${urlBase}/api/v1/status`);
+  });
+
   test("retorna os dados do banco de dados", async () => {
     const { dependencies } = await consultarStatus();
 
