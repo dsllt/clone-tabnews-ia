@@ -10,7 +10,7 @@ export async function GET() {
     opened_connections: number;
   }>(`
     SELECT
-      '16.0' AS version,
+      current_setting('server_version') AS version,
       current_setting('max_connections')::int AS max_connections,
       (
         SELECT count(*)::int
