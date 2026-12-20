@@ -57,6 +57,9 @@ async function aguardar(url: string, servidor: ChildProcess) {
 }
 
 export default async function setup(projeto: TestProject) {
+  // O `next start` roda em produção e não lê este arquivo sozinho.
+  process.loadEnvFile(".env.development");
+
   const [codigo] = await once(next("build"), "exit");
   if (codigo !== 0) {
     throw new Error("O build falhou.");
